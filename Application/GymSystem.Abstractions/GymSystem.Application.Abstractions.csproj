@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Infastructure\GymSystem.Common\GymSystem.Common.csproj" />
+    <ProjectReference Include="..\..\Domain\GymSystem.Domain\GymSystem.Domain.csproj" />
+    <ProjectReference Include="..\..\Infastructure\GymSystem.Infastructure\GymSystem.Infastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Services\IGeminiService\Contract\" />
+    <Folder Include="Services\IReportService\Contract\" />
+  </ItemGroup>
+
+</Project>
